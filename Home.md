@@ -10,5 +10,5 @@
 | Tides	         | Parasite             | v1.0    | [here](https://mqtthiqs.github.io/parasites/tides.html#download)  | [here](https://mqtthiqs.github.io/parasites/tides.html#documentation) |
 | Tides	         | Sheep             | v0.9    | [here](http://mutable-instruments.net/modules/sheep/manual)  | [here](http://mutable-instruments.net/modules/sheep/manual) |
 | Warps	         | Parasite             | v0.9    | [here](https://mqtthiqs.github.io/parasites/warps.html#download)  | [here](https://mqtthiqs.github.io/parasites/warps.html#documentation) |
-| Branches       | Twigs                | v1.0.1  | [here](https://github.com/arirusso/twigs/blob/master/releases/twigs-1.0.1.tar.gz?raw=true)  | [here](https://github.com/arirusso/twigs) |
+| Branches       | Twigs                | v1.0.2  | [here](https://github.com/arirusso/twigs/blob/master/releases/twigs-1.0.2.tar.gz?raw=true)  | [here](https://github.com/arirusso/twigs) |
 | Branches       | Erbse                | v02  | [here](https://github.com/Widy75/Eurorack-Builds/tree/master/erbse)  | [here](https://github.com/Widy75/Eurorack-Builds/tree/master/erbse) |
